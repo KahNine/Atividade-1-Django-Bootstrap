@@ -22,7 +22,7 @@ def tela_de_login(request):
 
 def cadastro(request):
     if request.method == 'POST':
-        # Adicione esta linha para ver todos os dados recebidos
+        # ver todos os dados recebidos
         print("Dados do formulário:", request.POST)
 
         # Captura os dados do formulário
