@@ -11,3 +11,4 @@ urlpatterns = [
     path('perfil/', views.perfil, name='perfil'),
     path('', views.tela_de_login, name='root'),
 ]
+
